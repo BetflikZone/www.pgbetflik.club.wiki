@@ -1,0 +1,1 @@
+`Copyright © 2023 pgbetflik.club All Rights Reserved. `
